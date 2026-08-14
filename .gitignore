@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+
+# SQLite database
+*.db
+
+# Opencode
+.opencode/package.json
+.opencode/package-lock.json
+.opencode/node_modules/
